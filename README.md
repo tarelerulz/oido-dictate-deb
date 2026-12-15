@@ -146,3 +146,12 @@ GPU worker errors appear only in the Speak window status line. There is no log f
 ## License
 
 GPL-3.0 (see `LICENSE`), the same license as [lokutor-ai/oido](https://github.com/lokutor-ai/oido), whose code the packaged binaries are built from. Model weights are not included and keep their own licenses (see `debian/copyright`).
+
+## Related projects
+
+More from [tarelerulz](https://github.com/tarelerulz) (offline speech and AI on the Raspberry Pi 400):
+
+- [oido](https://github.com/tarelerulz/oido): offline speech-to-text for the Raspberry Pi 400 and Android phones
+- [oido-streaming](https://github.com/tarelerulz/oido-streaming): live streaming dictation code for oido on the Pi 400 GPU
+- [heart-tts](https://github.com/tarelerulz/heart-tts): fast offline Read Aloud text-to-speech for the Raspberry Pi
+- [pi400-ai-notes](https://github.com/tarelerulz/pi400-ai-notes): measured results for local speech, text-to-speech and LLMs on a Pi 400
