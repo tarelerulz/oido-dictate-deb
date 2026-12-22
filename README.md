@@ -1,5 +1,7 @@
 # Packaging oido-dictate (CPU base + GPU add-on)
 
+**[All speed and accuracy numbers, every build, on one page](https://github.com/tarelerulz/SpeechVoice/blob/main/SPEED.md)**
+
 > Debian packages for the [oido](https://github.com/lokutor-ai/oido) dictation engine on Raspberry Pi OS (arm64).
 > Download the `.deb` files and `SHA256SUMS` from the Releases page, then `sha256sum -c SHA256SUMS`.
 > Copy them to `/tmp` before `apt install` to avoid a harmless `_apt ... Permission denied` notice.
