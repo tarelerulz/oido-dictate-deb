@@ -14,6 +14,15 @@
 
 Same PC (Intel Core i5-2500). [All speed numbers](https://github.com/tarelerulz/SpeechVoice/blob/main/SPEED.md).
 
+## Word accuracy on FreeBSD
+
+| 40 sentences, 447 words | Words wrong | Sentences with no mistakes |
+|---|---:|---:|
+| With the language model | 27 (about 6 in 100) | 24 |
+| Without it | 21 (about 5 in 100) | 29 |
+
+The FreeBSD engine gave the **same text as the Raspberry Pi 400** on all 40 sentences, both ways. The sentences are computer-made speech, so this does not test a real voice, a microphone, pause cutting or punctuation. Windows and Android were not tested. (2026-12-22)
+
 Two binary packages from one source tree:
 
 | package | arch | what it is |
