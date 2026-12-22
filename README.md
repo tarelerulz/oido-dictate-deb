@@ -4,6 +4,16 @@
 > Download the `.deb` files and `SHA256SUMS` from the Releases page, then `sha256sum -c SHA256SUMS`.
 > Copy them to `/tmp` before `apt install` to avoid a harmless `_apt ... Permission denied` notice.
 
+## Speed on FreeBSD and Windows
+
+| Oido dictation: speech to text, 11 s clip, 3 threads, model already loaded | Time |
+|---|---:|
+| FreeBSD 15 (package 0.1.5) | **138 ms** |
+| Windows 10 (SpeechVoice 1.2.0) | **141 ms** |
+| Windows 10 app, with punctuation added | 165 ms |
+
+Same PC (Intel Core i5-2500). [All speed numbers](https://github.com/tarelerulz/SpeechVoice/blob/main/SPEED.md).
+
 Two binary packages from one source tree:
 
 | package | arch | what it is |
